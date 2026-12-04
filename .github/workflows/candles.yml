@@ -1,0 +1,35 @@
+name: Gráficos de candles
+
+on:
+  schedule:
+    # De segunda a sexta, a cada hora das 10h às 18h de Brasília (13h às 21h UTC)
+    - cron: "0 13-21 * * 1-5"
+    # Fim de semana: o Bitcoin continua andando, atualiza 3 vezes por dia
+    - cron: "0 12,18,23 * * 0,6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar os SVGs
+        run: python scripts/candles.py dist
+
+      - name: Publicar no branch candles
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: candles
+          build_dir: dist
+          commit_message: "Atualiza os gráficos de candles"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
