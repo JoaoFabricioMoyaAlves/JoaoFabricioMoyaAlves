@@ -52,7 +52,7 @@ Também invisto em **ações, mini índice, criptomoedas e memecoins**, e levo a
 | **Caderneta de Obras Digital** | Sistema de acompanhamento de obras com assinatura digital, carimbo de tempo e log de auditoria | React, .NET, PostgreSQL, MinIO |
 | **Gerador de contratos** | Gera termos e contratos preenchidos a partir dos dados do cliente | HTML, JavaScript |
 | **Agente de vídeo** | Cria vídeos animados 2D e 3D inteiramente por código, com voz e legenda sincronizadas | Remotion, Three.js, Whisper |
-
+| **LeadSight** | Usa a base pública de CNPJs da Receita, filtra empresas por CNAE e enriquece cada uma com site e contatos para montar listas de prospecção | TypeScript, React, PostgreSQL, Gemini |
 ---
 
 #### 🧰 Stack
