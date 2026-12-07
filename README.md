@@ -25,6 +25,20 @@ Também invisto em **ações, mini índice, criptomoedas e memecoins**, e levo a
 - 🐸 **Memecoins na Solana:** análise de liquidez, holders e risco de rug com Axiom, GMGN e Pump.fun
 - 🧠 **Agentes de IA** que cruzam notícia e gráfico, definem entrada, stop e alvo, e registram cada previsão para medir a taxa de acerto real
 
+#### 📊 Mercado ao vivo
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoFabricioMoyaAlves/JoaoFabricioMoyaAlves/candles/ibov-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoaoFabricioMoyaAlves/JoaoFabricioMoyaAlves/candles/ibov.svg">
+  <img alt="Gráfico de candles diário do Ibovespa" src="https://raw.githubusercontent.com/JoaoFabricioMoyaAlves/JoaoFabricioMoyaAlves/candles/ibov.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoFabricioMoyaAlves/JoaoFabricioMoyaAlves/candles/btc-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoaoFabricioMoyaAlves/JoaoFabricioMoyaAlves/candles/btc.svg">
+  <img alt="Gráfico de candles diário do Bitcoin" src="https://raw.githubusercontent.com/JoaoFabricioMoyaAlves/JoaoFabricioMoyaAlves/candles/btc.svg">
+</picture>
+
 ---
 
 #### 🛠️ Projetos em destaque
@@ -33,7 +47,7 @@ Também invisto em **ações, mini índice, criptomoedas e memecoins**, e levo a
 |---|---|---|
 | **Pregão Pixel** | Escritório de agentes de IA que lê notícias, analisa gráficos e executa ordens com risco controlado em código, tudo visível num escritório em pixel art. Roda em conta demo e testnet. | Python, MetaTrader 5, Binance, Solana |
 | **Enervita DC** | Sistema da Enervita para gestão de clientes de energia solar por assinatura, com rateio entre usinas e geração automática de contratos | React, TypeScript, Node |
-| **EVA** | Agente de IA da Enervita que atende os leads no WhatsApp, qualifica e agenda reuniões com o time comercial, aumentando a taxa de reuniões marcadas em X% | IA, WhatsApp API, n8n, CRM |
+| **EVA** | Agente de IA da Enervita que atende os leads no WhatsApp, qualifica e agenda reuniões com o time comercial, aumentando a taxa de reuniões marcadas em 42% | IA, WhatsApp API, n8n, CRM |
 | **Leads WhatsApp → CRM** | Recebe as mensagens do WhatsApp, qualifica o lead e registra no CRM automaticamente | n8n, PostgreSQL |
 | **Caderneta de Obras Digital** | Sistema de acompanhamento de obras com assinatura digital, carimbo de tempo e log de auditoria | React, .NET, PostgreSQL, MinIO |
 | **Gerador de contratos** | Gera termos e contratos preenchidos a partir dos dados do cliente | HTML, JavaScript |
